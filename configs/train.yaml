@@ -1,0 +1,7 @@
+data:
+  path: data/train.csv
+
+train:
+  test_size: 0.2 # Ignored if cv = true
+  cv: false 
+  random_state: 42

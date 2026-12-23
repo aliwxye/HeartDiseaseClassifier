@@ -1,0 +1,24 @@
+[project]
+name = "heartdiseaseclassifier"
+version = "0.1.0"
+description = "A simple project made to understand basic structure"
+readme = "README.md"
+authors = [
+    { name = "Vladislav Zhukov", email = "vladko458@mail.ru" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.168.4",
+    "joblib>=1.6.0",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+    "pyyaml>=6.0.5",
+    "scikit-learn>=1.10.0",
+    "seaborn>=0.13.2",
+]
+
+[dependency-groups]
+dev = [
+    "mlflow>=3.19.0",
+    "pytest>=9.2.0",
+]
